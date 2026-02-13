@@ -1,0 +1,43 @@
+/* Banner Section */
+.banner {
+  background-image: url('C:/FirstAngular/Sample/firstproject/src/app/assets/253418.jpg'); /* Replace with your library image */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.banner h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.banner p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.banner .btn {
+  font-size: 1.2rem;
+  padding: 10px 30px;
+}
+
+/* Features Section */
+.features i {
+  color: #007bff;
+}
+
+.features h4 {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Services Section */
+.services {
+  background-color: #f8f9fa;
+}
+
+.services h5 {
+  font-weight: bold;
+}

@@ -1,0 +1,23 @@
+/* Add space above the footer */
+footer {
+  margin-top: 50px; /* Adjust the value as needed */
+}
+
+/* Ensure footer stays at the bottom for short pages */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+}
+
+/* Optional styling for the footer */
+footer {
+  background-color: #343a40;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}

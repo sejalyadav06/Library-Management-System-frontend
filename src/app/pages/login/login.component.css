@@ -1,0 +1,130 @@
+/* Full-page background with particles */
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, #0653d9, #044cd1);
+  z-index: -1;
+}
+
+/* General body style */
+body.login {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #fff;
+}
+
+/* Centering container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Login box */
+.login-container-wrapper {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Logo icon */
+.logo {
+  text-align: center;
+  font-size: 48px;
+  color: #00d4ff;
+  margin-bottom: 20px;
+}
+
+/* Welcome text */
+.welcome {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* Form inputs */
+.form-control {
+  border: none;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #f2f2f2;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 2px #00d4ff;
+  outline: none;
+}
+
+/* Icons inside form */
+.form-group.relative {
+  position: relative;
+}
+
+.form-group.relative i {
+  position: absolute;
+  right: 20px;
+  top: 12px;
+  color: #aaa;
+}
+
+/* Button */
+.btn-success {
+  background: #acc8cd;
+  border: none;
+  border-radius: 30px;
+  padding: 12px;
+  font-size: 18px;
+  transition: background 0.3s;
+}
+
+.btn-success:hover {
+  background: #00aacc;
+}
+
+/* Checkboxes */
+.checkbox {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.checkbox a {
+  color: #bdd8de;
+  text-decoration: none;
+}
+
+.checkbox a:hover {
+  text-decoration: underline;
+}
+
+/* Registration link */
+.text-center a.text-primary {
+  color: #00d4ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.text-center a.text-primary:hover {
+  text-decoration: underline;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .login-container-wrapper {
+    padding: 30px 20px;
+  }
+}

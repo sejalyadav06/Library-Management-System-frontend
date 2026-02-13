@@ -1,0 +1,100 @@
+<!-- Book List View -->
+<div *ngIf="!showEdit" class="container">
+  <h2>Book List</h2>
+  <button routerLink="/managebooks" class="btn btn-outline-primary mb-3">
+    Add New Books
+  </button>
+
+  <table class="table table-bordered">
+    <thead>
+      <tr style="background-color: rgb(43, 150, 226); color: white;">
+        <th>Sl No</th>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Publisher</th>
+        <th>Language</th>
+        <th>Category</th>
+        <th>Status</th>
+        <th>Added Date</th>
+        <th>Edit</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let book of books; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ book.title }}</td>
+        <td>{{ book.author }}</td>
+        <td>{{ book.publisher }}</td>
+        <td>{{ book.language }}</td>
+        <td>{{ book.category }}</td>
+        <td>{{ book.status }}</td>
+        <td>{{ book.addedDate | date: 'shortDate' }}</td>
+        <td>
+          <button class="btn btn-warning btn-sm" (click)="openEditDialog(book)">
+            Edit
+          </button>
+
+        </td>
+
+      </tr>
+      <tr *ngIf="books.length === 0">
+        <td colspan="9" class="text-center">No books available</td>
+      </tr>
+
+    </tbody>
+  </table>
+</div>
+
+<!-- Edit Form -->
+<div *ngIf="showEdit" class="container">
+  <h2>Edit Book</h2>
+  <form>
+    <div class="form-group">
+      <label>Title</label>
+      <input class="form-control" type="text" [(ngModel)]="title" name="title" required />
+    </div>
+
+    <div class="form-group">
+      <label>Author</label>
+      <input class="form-control" type="text" [(ngModel)]="author" name="author" required />
+    </div>
+
+    <div class="form-group">
+      <label>Publisher</label>
+      <input class="form-control" type="text" [(ngModel)]="publisher" name="publisher" required />
+    </div>
+
+    <div class="form-group">
+      <label>Published Date</label>
+      <input class="form-control" type="date" [(ngModel)]="publishedDate" name="publishedDate" required />
+    </div>
+
+    <div class="form-group">
+      <label>Language</label>
+      <input class="form-control" type="text" [(ngModel)]="language" name="language" required />
+    </div>
+
+    <div class="form-group">
+      <label>Category</label>
+      <select class="form-control" [(ngModel)]="categoryId" name="categoryId" required>
+        <option value="" disabled>Select a category</option>
+        <option value="1">Mathematics</option>
+        <option value="2">Physics</option>
+        <option value="3">Chemistry</option>
+        <option value="4">Programming</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Status</label>
+      <select class="form-control" [(ngModel)]="status" name="status" required>
+        <option value="" disabled>Select a status</option>
+        <option value="Available">Available</option>
+        <option value="Unavailable">Unavailable</option>
+      </select>
+    </div>
+
+    <button class="btn btn-secondary mr-2" type="button" (click)="close()">Cancel</button>
+    <button class="btn btn-primary" type="button" (click)="Update()">Update Book</button>
+  </form>
+</div>

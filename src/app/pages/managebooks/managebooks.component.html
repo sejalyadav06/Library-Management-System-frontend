@@ -1,0 +1,60 @@
+<div class="container">
+  <h2 class="text-center mb-4">Add new Book</h2>
+  <form (ngSubmit)="saveBook()">
+
+    <div class="form-group">
+      <label for="title">Title</label>
+      <input type="text" class="form-control" id="title" [(ngModel)]="Title" name="title" placeholder="Enter Book Title" required>
+    </div>
+
+    <div class="form-group">
+      <label for="author">Author</label>
+      <input type="text" class="form-control" id="author" [(ngModel)]="Author" name="author" placeholder="Enter Author's Name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="publisher">Publisher</label>
+      <input type="text" class="form-control" id="publisher" [(ngModel)]="Publisher" name="publisher" placeholder="Enter Publisher's Name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="addedDate">Added Date</label>
+      <input type="date" class="form-control" id="addedDate" [(ngModel)]="AddedDate" name="addedDate" required>
+    </div>
+
+    <div class="form-group">
+      <label for="language">Language</label>
+      <input type="text" class="form-control" id="language" [(ngModel)]="Language" name="language" placeholder="Enter Language" required>
+    </div>
+
+    <div class="form-group">
+      <label for="bookDescription">Book Description</label>
+      <textarea class="form-control" id="bookDescription" rows="4" [(ngModel)]="BookDescription" name="bookDescription" placeholder="Enter Book Description" required></textarea>
+    </div>
+
+    <div class="mb-3">
+      <label for="cars">Category:</label>
+
+      <select name="category" id="category" class="form-control"  (change)="onRoleChange($event)">
+        <option value="1">Mathematics</option>
+        <option value="2">Physics</option>
+        <option value="3">Chemistry</option>
+        <option value="4">Programming</option>
+      </select>
+    </div>
+
+
+
+
+
+    <div class="form-group">
+      <label for="status">Status</label>
+      <select class="form-control" id="status" [(ngModel)]="Status" name="status" required>
+        <option value="available">Available</option>
+        <option value="not available">Not Available</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-block">Save Book</button>
+  </form>
+</div>

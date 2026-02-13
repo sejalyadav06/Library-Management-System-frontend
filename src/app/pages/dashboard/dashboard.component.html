@@ -1,0 +1,63 @@
+<div class="container mt-5">
+  <h2 class="text-center">Library Management Dashboard</h2>
+
+  <div class="row text-center mt-4">
+
+    <div class="col-md-3">
+  <div class="card text-white bg-primary mb-3">
+    <div class="card-header">Total Books</div>
+    <div class="card-body">
+      <h1 class="card-title">{{ totalBooks }}</h1>
+    </div>
+  </div>
+</div>
+
+
+    <div class="col-md-3">
+      <div class="card text-white bg-success mb-3">
+        <div class="card-header">Total Users</div>
+        <div class="card-body">
+          <h1 class="card-title">{{ totalUsers }}</h1>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-3">
+      <div class="card text-white bg-warning mb-3">
+        <div class="card-header">Issued Books</div>
+        <div class="card-body">
+          <h1 class="card-title">{{ issuedBooks }}</h1>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-3">
+      <div class="card text-white bg-danger mb-3">
+        <div class="card-header">Overdue Books</div>
+        <div class="card-body">
+          <h1 class="card-title">{{ overdueBooks }}</h1>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row mt-4">
+    <div class="col-md-6">
+      <button routerLink="/booklists" class="btn btn-outline-primary btn-block">List of Books</button>
+    </div>
+    <div class="col-md-6">
+      <button routerLink="/register-users" class="btn btn-outline-success btn-block">Manage Users</button>
+    </div>
+  </div>
+
+  <div class="row mt-3">
+    <div class="col-md-6">
+      <button class="btn btn-outline-warning btn-block">View Issued Books</button>
+    </div>
+    <div class="col-md-6">
+      <button class="btn btn-outline-danger btn-block">Overdue Management</button>
+    </div>
+  </div>
+</div>

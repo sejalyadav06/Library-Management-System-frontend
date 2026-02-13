@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+</head>
+<body>
+
+  <div class="topnav">
+    <a class="active" routerLink="/home">Home</a>
+    <a routerLink="/registration">Register Here</a>
+    <a routerLink="/register-users">Registered Users</a>
+    <a routerLink="/booklists">List of Books</a>
+
+
+    <div *ngIf="isLoggedIn == 'false'">
+      <a routerLink="/login">Login</a>
+    </div>
+    <div *ngIf="isLoggedIn == 'true'" class="dropdown">
+      <a href="javascript:void(0)" class="dropbtn">Welcome : {{firstName | uppercase}} {{lastName | uppercase}} | {{roleName}}</a>
+      <div class="dropdown-content">
+        <a routerLink="/dashboard">Go to Dashboard</a>
+        <a routerLink="/login">Login</a>
+      </div>
+      <a (click)="logout()">Logout</a>
+
+
+    </div>
+  </div>
+
+
+</body>
+</html>

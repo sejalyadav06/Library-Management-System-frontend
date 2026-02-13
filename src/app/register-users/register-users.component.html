@@ -1,0 +1,38 @@
+<div class="container mt-5">
+  <h2 class="text-center">Registered Users</h2>
+  <div class="mb-3">
+    <input type="text"  [(ngModel)]="searchQuery"   class="form-control" placeholder="Search by name" />
+  </div>
+  <table class="table">
+    <thead class="table">
+      <tr style="background-color: rgb(43, 150, 226);">
+        <th>Sl. No.</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Mobile</th>
+        <th>Aadhaar Number</th>
+        <th>Address</th>
+        <th>Role</th>
+
+        <th>Edit</th>
+        <th>Delete</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let data of usersList|search: searchQuery | paginate: { itemsPerPage: 5, currentPage: p } ; index as i ">
+        <td>{{5 * (p - 1) + (i+1) }}</td>
+        <td>{{data.firstname}} {{data.lastname}}</td>
+        <td>{{data.email}}</td>
+        <td>{{data.mobno}}</td>
+        <td>{{data.adhar}}</td>
+        <td>{{data.address}}</td>
+        <td>{{data.role}}</td>
+
+        <td><button class="btn btn-warning" (click)="openEditDialog(data)" >EDIT</button></td>
+        <td><button class="btn btn-danger" (click)="deleteUser(data.id)">DELETE</button></td>
+      </tr>
+    </tbody>
+  </table>
+  <pagination-controls (pageChange)="p = $event"></pagination-controls>
+
+</div>
